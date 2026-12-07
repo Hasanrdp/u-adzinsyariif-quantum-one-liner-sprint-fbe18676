@@ -73,4 +73,3 @@ if __name__ == "__main__":
 # - Run: python3 main.py  (writes $MAKEFUN_OUTPUT_DIR/entry.txt, default /output/entry.txt)
 # - The program re-reads the file it just wrote and refuses to report
 #   success unless the written bytes match the pin exactly.
-
